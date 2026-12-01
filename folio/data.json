@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
-  "revision": 1796108424194,
-  "updatedAt": 1796108424194,
+  "revision": 1796108431506,
+  "updatedAt": 1796108431506,
   "items": {
+    "05a45666-100b-4dce-a048-60e96db06b63": {
+      "createdAt": 1796108428339,
+      "domain": "newsletter.maartengrootendorst.com",
+      "favicon": "https://substackcdn.com/image/fetch/$s_!93S0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6a761438-8397-4d68-969d-0c84cb516245%2Ffavicon-32x32.png",
+      "id": "05a45666-100b-4dce-a048-60e96db06b63",
+      "lastOpenedAt": null,
+      "note": "",
+      "resumeSnapshot": null,
+      "status": "unread",
+      "tags": [],
+      "title": "A Visual Guide to Agent Harnesses - by Maarten Grootendorst",
+      "updatedAt": 1796108428339,
+      "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
+    },
     "0ff6881b-1387-43b3-a4d2-aa81242d8f62": {
       "createdAt": 1787973109312,
       "domain": "x.com",
