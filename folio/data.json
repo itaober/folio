@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1796108391354,
-  "updatedAt": 1796108391354,
+  "revision": 1796108404638,
+  "updatedAt": 1796108404638,
   "items": {
     "0ff6881b-1387-43b3-a4d2-aa81242d8f62": {
       "createdAt": 1787973109312,
@@ -16,6 +16,20 @@
       "title": "X 上的 Yifeng \"Evan\" Wang：“异步续延与 Effect 架构的第一性原理” / X",
       "updatedAt": 1787973109312,
       "url": "https://x.com/ewind_dev/status/2092955281714209193"
+    },
+    "18ddbda1-2a17-497a-a37e-1167a99ef92e": {
+      "createdAt": 1796108399308,
+      "domain": "blog.dejavu.moe",
+      "favicon": "https://blog.dejavu.moe/favicon-32x32.png",
+      "id": "18ddbda1-2a17-497a-a37e-1167a99ef92e",
+      "lastOpenedAt": null,
+      "note": "",
+      "resumeSnapshot": null,
+      "status": "done",
+      "tags": [],
+      "title": "AI 是如何操作电脑和浏览器的？ | Dejavu's Blog",
+      "updatedAt": 1796108401508,
+      "url": "https://blog.dejavu.moe/posts/how-does-ai-operate-computers-and-browsers/"
     },
     "2c805ca7-3bc9-4eb3-bf50-8df7ad824618": {
       "createdAt": 1779688267452,
