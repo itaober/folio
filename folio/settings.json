@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "revision": 1796108412353,
-  "updatedAt": 1796108412353,
+  "revision": 1796108421562,
+  "updatedAt": 1796108421562,
   "settings": {
     "locale": "zh-CN",
     "defaultStatus": "unread",
     "sortMode": "saved_desc",
     "optionsDefaultViewMode": "last",
     "optionsFixedView": "unread",
-    "optionsLastView": "reading",
+    "optionsLastView": "unread",
     "popupDefaultViewMode": "last",
     "popupFixedView": "unread",
     "popupLastView": "unread"
