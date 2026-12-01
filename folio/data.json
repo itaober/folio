@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1796108431506,
-  "updatedAt": 1796108431506,
+  "revision": 1796108435015,
+  "updatedAt": 1796108435015,
   "items": {
     "05a45666-100b-4dce-a048-60e96db06b63": {
       "createdAt": 1796108428339,
@@ -14,7 +14,7 @@
       "status": "unread",
       "tags": [],
       "title": "A Visual Guide to Agent Harnesses - by Maarten Grootendorst",
-      "updatedAt": 1796108428339,
+      "updatedAt": 1796108431789,
       "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
     },
     "0ff6881b-1387-43b3-a4d2-aa81242d8f62": {
